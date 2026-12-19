@@ -1,0 +1,19 @@
+{
+  "id": "darkstone-calc",
+  "name": "Darkstone Calc",
+  "packageName": "com.darkstone.calculator",
+  "repo": "defacesh/darkstone-calc",
+  "platform": "android",
+  "category": "Araçlar",
+  "summary": "Hızlı, güvenli ve bilimsel bir hesap makinesi; birim dönüştürücü ve günlük hesaplama araçları içerir.",
+  "iconUrl": "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/assets/logo.png",
+  "featureGraphicUrl": "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/store-assets/feature-graphic-1024x500.png",
+  "screenshots": [
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/01-home.png",
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/02-scientific.png",
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/03-history.png",
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/05-settings.png",
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/07-tools.png",
+    "https://raw.githubusercontent.com/defacesh/darkstone-calc/main/screenshots/08-converter.png"
+  ]
+}
